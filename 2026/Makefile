@@ -1,6 +1,6 @@
 DAYS := $(shell seq 1 12)
 
-.PHONY: all $(DAYS) lint test input
+.PHONY: all $(DAYS) lint format test input
 
 all: $(DAYS)
 
