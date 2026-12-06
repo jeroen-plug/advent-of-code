@@ -1,4 +1,4 @@
-aoc::solution!(2, "");
+aoc::solution!(2, "Fulminating Farmland");
 
 use itertools::Itertools;
 
